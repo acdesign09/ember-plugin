@@ -1,5 +1,5 @@
 ---
-description: Ember's self-check. Reports in plain words which tasks exist, whether they can run on their own with Gmail, when they last ran, whether memory works, and whether a letter is owed.
+description: Ember's self-check. Reports in plain words which tasks exist, whether they can run on their own with Gmail, when they last ran, whether memory works, whether a letter is owed, and how many Thursday questions were answered.
 ---
 
 # /ember:check
@@ -12,6 +12,7 @@ Report in plain words, one short line each, with ✓ / – / ✗. Change nothing
 4. **Memory:** read Ember's memory (the saved data of the page titled "Ember") and write a small test value, then remove it. Say whether both worked, and whether the last runs read and wrote it.
 5. **Right account:** the Gmail connected in this chat vs. the one saved at setup.
 6. **A letter owed:** has a Friday passed since the last letter's "covers to"? If so, offer `/ember:letter`.
-7. **Settings:** test mode and pretend date, pause until, search status.
+7. **Thursday questions:** how many were sent and how many were answered (for example "3 questions since Nov 5, 2 answered"). Just the numbers, no judgement.
+8. **Settings:** test mode and pretend date, pause until, search status.
 
 Read-only for email: never send, label, move or delete any email.

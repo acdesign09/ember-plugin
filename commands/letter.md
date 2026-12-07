@@ -41,8 +41,8 @@ Read Gmail (and Calendar if connected) for the covered period with the facts ski
 ## 4a. Thursday run
 
 - If letters are paused (settings: pause until a date after today), say nothing and stop. Record the run.
-- Otherwise follow the questions skill: at most one question (maybe "one more quick one?" later), only if there is one that would change Friday's letter. **If there's nothing to ask, send nothing.**
-- Save what was asked in **questions**. Record the run. Stop here.
+- Otherwise follow the questions skill: one question, only if its answer would change Friday's main point, answerable with a tap or a few words. **Most weeks there's nothing to ask: send nothing and finish quietly.**
+- If a question was sent, save it in **questions** as `not answered` (an answer in any chat marks it `answered`). Record the run. Stop here.
 
 ## 4b. Friday letter
 

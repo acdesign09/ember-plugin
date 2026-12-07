@@ -117,7 +117,7 @@ What's kept, and nothing more:
   - the link is to the receipt (the email or event). Never store message text.
 - **letters:** date · covers from · covers to · title · week type · the one idea · link to the page
 - **learned:** the user's answers, kept as rules (for example "Framer = portfolio," "Cisco = Splunk," "freelance counts: no")
-- **questions:** what was asked, when, and the answer
+- **questions:** what was asked, when, whether it was answered (`answered` · `not answered`), and the answer
 - **runs:** one line per run: when · which run · Gmail available yes/no · right account yes/no · memory read and written yes/no · what happened
 - **scan:** setup's quick-scan results, only until setup finishes (deleted if setup isn't finished in time)
 - **replay:** kept separate from everything above (see `/ember:replay`)
