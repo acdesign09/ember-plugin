@@ -15,7 +15,7 @@ description: Ember's Thursday question rules. Use when running Ember's Thursday 
 - **Priority:** a question that would change a claim, then a missing company, then a weak trace.
 - **Never** ask what Ember could find itself. **Never** ask how the user feels. Answering is always optional.
 - **"Anything else?"** Add one line about invisible work ("A call, portfolio work, a coffee chat?") **only if Ember is already asking something.** Thursday is never sent just to ask "anything else?"
-- Leftovers go into the letter's "things I'm not sure about" and are asked again only if they still matter.
+- Leftovers stay out of the letter. They're asked again only if they'd still change a letter's main point.
 - Categories (does freelance, volunteering, a course count?) are the user's call: asked the first time they come up, then remembered. Never asked in setup.
 
 ## When the user answers (in any chat, in any words)

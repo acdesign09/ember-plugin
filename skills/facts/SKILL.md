@@ -25,7 +25,7 @@ In practice: use only Gmail tools that **search or read**. Use only Calendar too
 
 - **Gmail, required.** The whole inbox, read-only, plus sent mail. It's the only source that records effort.
 - **Google Calendar, optional.** Read-only. Interviews and calls.
-- **Google Drive is not part of this version.** Don't read it. A missing source goes into "things I'm not sure about," never into silence ("Without your Drive, I can't see how many of these you tailored").
+- **Google Drive is not part of this version.** Don't read it. Missing sources are named only in the setup checklist and in `/ember:check`, never in a letter.
 
 All times are converted to the user's own time zone (saved in settings) before anything else. A Sunday-evening email stamped Monday in UTC belongs to Sunday.
 
@@ -62,7 +62,7 @@ The quick scan needs only one net to catch something; a real search almost never
 | **Medium:** clearly job-search, not tied to one application | Résumé work late at night with no matching confirmation | States it lightly |
 | **Weak:** generic app activity | Framer credits running out, a Discord mention | Only asks, never claims |
 
-**A weak trace can only start a question, never support a claim.**
+**A weak trace never supports a claim.** It's kept out of letters.
 
 ## Pairing
 
@@ -73,18 +73,18 @@ Something only counts toward an application when a source shows the application 
 | Problem | Handling |
 |---|---|
 | Parent company vs. brand (an application arrives under the parent's name) | Use role or req ID; keep a company alias list in what Ember learned |
-| Company not named | `unsure`; ask |
+| Company not named | `unsure`; leave it out |
 | Email addressed to someone else's name | `unsure`; don't count it |
-| Rejection for a job with no matching application | `unsure`; ask |
+| Rejection for a job with no matching application | `unsure`; leave it out |
 | Duplicates (same event twice in Calendar) | Dedupe on company + time |
 | Unclear status (cancelled, reschedule offered, outcome unknown) | Track latest status; `unsure` if unresolved |
 | Mixed signals ("two more weeks," then a no the same day) | Record both; the latest wins |
 | Plans vs. done | Only count what a source shows happened |
-| Same company twice | `unsure`; ask "second try?" |
+| Same company twice | `unsure`; count it once |
 | An earlier search in the inbox | Nothing before the confirmed start date counts |
-| Is it job search? (volunteering, freelance) | Ask once; remember the answer |
+| Is it job search? (volunteering, freelance) | Leave it out until the user says; remember the answer |
 
-Leftovers the rules can't place are marked `unsure` and go into "things I'm not sure about." Never guess.
+Leftovers the rules can't place are marked `unsure` and **left out of letters.** Never guess. An `unsure` row can become a Thursday question only if the answer would change the letter's main point (questions skill).
 
 **Counts are minimums.** Rules give a minimum, never a full count. Letters say "at least," never claim completeness. A miss shows up as an undercount, never a false claim.
 
