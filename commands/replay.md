@@ -20,7 +20,7 @@ Use the **facts** and **voice** skills. Read-only: use only Gmail and Calendar s
 1. **Cutoff:** that Friday. Use only emails and events dated up to then. No peeking ahead.
 2. **Facts:** build that week's facts (from the previous Friday + 1 day to this Friday) on top of the earlier replay weeks, with the facts skill.
 3. **Letter:** write it with the voice skill as if it were that Friday: one idea and the week type, with anything unsure *then* left out (no "things I'm not sure about" section). It may only refer back to earlier replay letters, never forward.
-4. **Fact check,** then publish as a plain page titled **"Replay · week of <date>"**.
+4. **Fact check and consistency check** (facts skill), then publish as a plain page titled **"Replay · week of <date>"**.
 5. Save the week in **replay** (date, week type, one idea, link) and save the progress (last Friday done).
 
 ## Batches

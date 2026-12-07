@@ -77,7 +77,7 @@ A plain letter page: no illustration, no audio.
 - **Explain the gap if there was one:** "Last Friday's letter didn't go out, so this one covers two weeks." After a pause: the whole gap.
 - **No comparisons until there's history:** with under about four weeks of history, don't compare with "your usual" or claim direction.
 
-Before publishing, run the fact check from the facts skill.
+Before publishing, run the fact check and the consistency check from the facts skill.
 
 ## Talking in chat
 

@@ -50,6 +50,14 @@ The quick scan needs only one net to catch something; a real search almost never
 
 **Noise to drop:** `editors-noreply@linkedin.com`, `jobalerts-noreply@linkedin.com`, `newsletters-noreply@linkedin.com`, "apply now to," "your job's expiring," `alerts.talent.com`, one-time and security codes, unsubscribe confirmations, employer marketing newsletters.
 
+**Interviews are recognised by pattern, not by the word.** A live conversation with a company counts as an `interview`, whatever it's called: "meet and greet," "chat," "intro call," "coffee," "screen." Look for the pattern, in any order and with any of the steps missing:
+1. a scheduling or availability request from the company (or a Calendly-style link)
+2. a confirmation of a time
+3. a calendar event with someone at the company
+4. a thank-you from the user afterwards
+
+Two or more of these around the same date with the same company is an interview (the invite or scheduling step is also a door, `interview_invite`). Example: a "gaiia meet and greet" on Oct 27, set up by email, on the calendar, followed by a thank-you, counts as an interview with gaiia.
+
 **Tool notification emails** (Framer, Netlify, Asana, Discord and similar): weak traces only.
 
 **Beyond phrases (full read):** once a company is known, any mail from its domain counts, and replies in threads the user started count.
@@ -127,3 +135,12 @@ Test mode facts and letters are marked `test` so they're never mixed with real o
 ## Fact check before publishing
 
 Every number, company and date in a letter must exist in the facts. If one doesn't, rewrite the sentence or drop it. Never publish an untraceable claim.
+
+## Consistency check (on top of the fact check)
+
+Before any letter goes out:
+- **Every company or event named in a claim must be inside the group that claim counts,** or be marked as different ("three interviews, plus a meet and greet at …" only if the meet and greet isn't one of the three; under the pattern rule above it usually is).
+- **Counts and lists must agree.** If the letter says "four companies," exactly four are named or none are; if it lists them, the list has that many.
+- The same event isn't counted twice under two names, and one group's count doesn't silently include another group's items (effort vs. doors).
+
+If anything disagrees, fix the sentence before publishing.

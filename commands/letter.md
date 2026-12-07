@@ -53,6 +53,7 @@ Otherwise:
 2. **The one idea**, using the voice skill's order. Read the last few letters in memory: new beats repeated, and don't open the same way.
 3. **Write** the letter with the voice skill, as a **plain letter page** (no illustration, no audio). Title it for its one idea. In test mode prefix the title with "Ember TEST · ".
 4. **Fact check:** every number, company and date must exist in the facts. Rewrite or drop anything that doesn't. Never publish an untraceable claim.
+   **Consistency check:** every company or event named in a claim is inside the group that claim counts, or is marked as different ("plus a meet and greet at …"). Counts and lists agree. Fix before publishing.
 5. **Publish** the page, then save it in **letters** (date, covers from, covers to, title, week type, the one idea, link) and link it from the Ember page.
 6. **Test mode:** move the pretend date forward one week.
 7. Record the run in **runs**.
