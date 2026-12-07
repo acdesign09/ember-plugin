@@ -71,7 +71,7 @@ Proposed updates for Alex to copy over (not made here, since the doc isn't in a 
 
 ---
 
-## Dec 7, 2026: version 0.2.0 (Alex's Nov 29 decisions)
+## Dec 7, 2026: version 1.1.0 (first pushed as 0.2.0) (Alex's Nov 29 decisions)
 
 | # | Decision | Where it lives |
 |---|---|---|
@@ -89,3 +89,5 @@ Proposed updates for Alex to copy over (not made here, since the doc isn't in a 
 - **Older setups:** start, check and end still recognise the old "Ember" memory page and "Ember TEST · …" tasks.
 - **Automatic approval** is no longer requested. If a task stops to ask with nobody there, `/ember:check` shows it from the run history and offers to fix what it can.
 - **Not tested yet:** whether a task without the plugin attached reads the rules copy correctly (fits test M2/M3).
+
+- **Version jumped to 1.1.0** (Dec 7): the Claude app showed the installed plugin as "1.0" and wouldn't offer 0.2.0 as an update, so the version was set clearly higher. Same content as 0.2.0.
