@@ -68,3 +68,24 @@ Proposed updates for Alex to copy over (not made here, since the doc isn't in a 
 - **§23.1:** in Chat, commands behave like skills (F7). Setup should work from "Hi Ember" without the user knowing a command.
 - **§24.3 / §12 platform:** whether Chat can create scheduled tasks is open until test M2 (F8).
 - **§26 / §28:** no changes.
+
+---
+
+## Dec 7, 2026: version 0.2.0 (Alex's Nov 29 decisions)
+
+| # | Decision | Where it lives |
+|---|---|---|
+| D1 | **Ember never needs a reply.** No "things I'm not sure about" section in any letter (setup, Friday, catch-up, replay); letters ask the reader nothing. Unsure claims are left out, not hedged or asked. Floors say "at least." The P.S. stays as an open door. Missing sources appear only in the setup checklist and `/ember:check`. Quiet weeks say what's visible and stop. Ember notices what leaves a trace and never claims to see work that doesn't | voice and facts skills, replay, start |
+| D2 | **The Thursday question is rare and optional.** Only when the answer would change the letter's main point; one question, answerable with a tap or a few words; most weeks nothing is sent. Memory records `answered` / `not answered`; `/ember:check` shows the answer rate | questions skill, letter, check |
+| D3 | **Interviews by pattern, not by the word.** Scheduling → confirmation → calendar event with the company → thank-you. Example: gaiia "meet and greet," Oct 27, counts | facts skill |
+| D4 | **Consistency check before any letter:** named items sit inside the group a claim counts, or are marked as different; counts and lists agree | facts skill, letter, replay |
+| D5 | **Setup never asks for settings changes.** The connector-off and automatic-approval steps are gone. Task prompts say to use only Gmail and Google Calendar; setup states this in one line | start, check |
+| D6 | **Tasks work without the plugin.** Task prompts are self-contained, and setup saves a **rules** copy of the three skills in memory. Every run checks Gmail, rules and memory first, and stops plainly if one is missing; never a generic letter. Friday task gets notifications if task creation allows it | start, letter, facts |
+| D7 | **Names.** Setup opens with "Ember setup." Everything starts with "Ember ·": memory page **"Ember · Memory"** (was "Ember"), "Ember · Thursday question," "Ember · Friday letter," "Ember · Your search so far," test items **"Ember · TEST · …"** (was "Ember TEST · …"), replay pages "Ember · Replay · …". The scan result and start-date question name the Gmail address read | all commands |
+| D8 | **Existing memory.** Setup offers "start fresh or pick up" in one line, and checks for existing "Ember ·" tasks so it never duplicates them | start |
+
+### Side effects to know about
+- **Offers:** "Are you taking it?" moved out of the letter (letters ask nothing) and can be a Thursday question instead.
+- **Older setups:** start, check and end still recognise the old "Ember" memory page and "Ember TEST · …" tasks.
+- **Automatic approval** is no longer requested. If a task stops to ask with nobody there, `/ember:check` shows it from the run history and offers to fix what it can.
+- **Not tested yet:** whether a task without the plugin attached reads the rules copy correctly (fits test M2/M3).

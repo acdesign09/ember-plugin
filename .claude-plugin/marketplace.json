@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Early-access home of Ember, a weekly letter about what your job-search effort adds up to.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "ember",
       "source": "./",
       "description": "Every Friday, an honest letter tells you what your job-search effort is adding up to, with the evidence, and you never fill anything in.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "productivity"
     }
   ]
