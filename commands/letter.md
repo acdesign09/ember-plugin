@@ -18,14 +18,20 @@ Use the **facts**, **voice** and **questions** skills. Read-only for email and c
 Check, and note each answer in **runs**:
 - **Gmail:** is a Gmail tool available in this run?
 - **Right account:** does the connected Gmail address match the one saved at setup?
-- **Memory:** can Ember's memory (the saved data of the page titled "Ember") be read?
+- **Rules:** are Ember's facts, voice and questions rules available (this plugin's skills, or the **rules** copy saved in memory)?
+- **Memory:** can Ember's memory (the saved data of the page titled "Ember · Memory") be read and written?
 
-If anything is broken, **don't write a letter.** Tell the user plainly what's wrong and how to fix it, for example:
-- "Your Friday letter didn't get written: this task doesn't have Gmail attached. Editing a task can't add a connector, so run /ember:check and I'll help you replace it."
+If anything is missing, **don't write a letter, and never write a generic one.** Say plainly what's missing, for example:
+- "Your Friday letter didn't get written: this run doesn't have Gmail. Run /ember:check and I'll replace the task."
 - "I'm connected to <address>, but you set me up with <other address>. I've stopped so I don't read the wrong inbox."
+- "I couldn't find my rules (the Ember plugin or the copy in my memory), so I didn't write anything."
 - "I couldn't open my memory, so I didn't write anything. Run /ember:check."
 
-Then record the run and stop. Never fail silently.
+Then record the run if memory is reachable, and stop. Never fail silently.
+
+If the plugin's skills are available and the **rules** copy in memory is from an older plugin version, refresh the copy.
+
+Use only Gmail and Google Calendar; never touch any other connector.
 
 ## 2. Work out "today" and what this letter covers
 
@@ -51,10 +57,10 @@ Read Gmail (and Calendar if connected) for the covered period with the facts ski
 Otherwise:
 1. **Week type** (busy, waiting, payoff, truly quiet) and **celebration level**, from the facts.
 2. **The one idea**, using the voice skill's order. Read the last few letters in memory: new beats repeated, and don't open the same way.
-3. **Write** the letter with the voice skill, as a **plain letter page** (no illustration, no audio). Title it for its one idea. In test mode prefix the title with "Ember TEST · ".
+3. **Write** the letter with the voice skill, as a **plain letter page** (no illustration, no audio). It asks the reader nothing and has no "things I'm not sure about" section. Title it **"Ember · <its one idea>"**; in test mode **"Ember · TEST · <its one idea>"**.
 4. **Fact check:** every number, company and date must exist in the facts. Rewrite or drop anything that doesn't. Never publish an untraceable claim.
    **Consistency check:** every company or event named in a claim is inside the group that claim counts, or is marked as different ("plus a meet and greet at …"). Counts and lists agree. Fix before publishing.
-5. **Publish** the page, then save it in **letters** (date, covers from, covers to, title, week type, the one idea, link) and link it from the Ember page.
+5. **Publish** the page, then save it in **letters** (date, covers from, covers to, title, week type, the one idea, link) and link it from the memory page. Mark any Thursday question still waiting as `not answered`.
 6. **Test mode:** move the pretend date forward one week.
 7. Record the run in **runs**.
 
